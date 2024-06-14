@@ -1,3 +1,4 @@
+```
 public class Main {
     public static void main(String[] args) {
         new ConcreteMediator();
@@ -51,3 +52,4 @@ class ServiceB {
         System.out.println("ServiceB Processing");
     }
 }
+```
