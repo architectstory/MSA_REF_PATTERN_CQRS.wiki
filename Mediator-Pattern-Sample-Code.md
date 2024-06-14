@@ -1,5 +1,5 @@
 ```
-public class Main {
+public class MediatorPattern {
     public static void main(String[] args) {
         new ConcreteMediator();
 
