@@ -5,8 +5,10 @@ public class MediatorPattern {
 
         ConcreteMediator mediator = new ConcreteMediator();
         ServiceA serviceA = new ServiceA(mediator);
-        serviceA.process();
+        ServiceB serviceB = new ServiceB(mediator);
 
+        serviceA.process();
+        serviceB.perform();
     }
 }
 
